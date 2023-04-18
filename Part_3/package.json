@@ -4,7 +4,7 @@
   "description": "Example Structure used by Alba Corp",
   "main": "index.js",
   "scripts": {
-    "start": "ts-node --files index.ts",
+    "start": "node init && ts-node --files index.ts",
     "listen": "ts-node-dev --files --respawn index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },

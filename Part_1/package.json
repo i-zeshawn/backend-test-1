@@ -5,7 +5,7 @@
   "main": "src/index.js",
   "scripts": {
     "test": "jest",
-    "start": "nodemon src/index.js"
+    "start": "node init && nodemon src/index.js"
   },
   "keywords": [],
   "type": "commonjs",
